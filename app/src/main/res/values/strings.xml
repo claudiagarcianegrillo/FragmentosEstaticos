@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Fragmentos</string>
+    <string name="primer_texto">Primer Fragmento, soy Claudia García</string>
+    <string name="segundo_texto">Ssegundo Fragmento</string>
+</resources>
